@@ -1,0 +1,9 @@
+{
+	"servers": {
+		"my-mcp-server-b7305625": {
+			"url": "https://mcppulse.10academy.org/proxy",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}
